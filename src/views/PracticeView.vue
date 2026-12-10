@@ -26,6 +26,12 @@ const subjectOptions = computed(() => [
 ])
 
 const availableCount = computed(() => questionsOfSubject(subjectId.value).length)
+const unseenCount = computed(
+  () =>
+    questionsOfSubject(subjectId.value).filter(
+      (question) => progress.statsFor(question.id).attempts === 0,
+    ).length,
+)
 const countOptions = computed(() =>
   PRACTICE_COUNTS.filter((option) => option <= availableCount.value),
 )
@@ -99,7 +105,7 @@ useEventListener(window, 'keydown', (event) => {
         <p class="eyebrow">練習模式</p>
         <h1 class="page-title">開始一場練習</h1>
         <p class="page-subtitle">
-          選擇科目與題數。系統會依你的錯誤紀錄加權抽題，讓不熟的題目優先出現。
+          選擇科目與題數。系統會先出還沒練過的題目；全部練過後，再依錯誤加權抽題。
         </p>
       </header>
 
@@ -146,8 +152,11 @@ useEventListener(window, 'keydown', (event) => {
 
         <div class="setup-footer">
           <p class="setup-summary">
-            從「{{ selectedSubjectName }}」隨機抽出 <strong>{{ count }}</strong> 題，同一輪不重複；
-            答錯的題目會提高加權，下一輪更容易遇到。
+            從「{{ selectedSubjectName }}」隨機抽出 <strong>{{ count }}</strong> 題，同一輪不重複。
+            <template v-if="unseenCount > 0">
+              這範圍還有 <strong>{{ unseenCount }}</strong> 題沒練過，會優先出現。
+            </template>
+            <template v-else> 這範圍已全部練過，接下來依錯誤加權優先複習。 </template>
           </p>
           <button class="btn btn-primary btn-lg" type="button" @click="startPractice">
             開始練習 →

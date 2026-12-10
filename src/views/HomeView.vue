@@ -142,7 +142,7 @@ const hasProgress = computed(() => progress.answeredCount > 0)
         <article class="how-card card">
           <span class="how-index">01</span>
           <h3>選範圍、選題數</h3>
-          <p>兩大科目任你挑，10 到 50 題隨機出題，同一輪絕不重複。</p>
+          <p>兩大科目任你挑，10 到 50 題隨機出題，同一輪絕不重複；沒練過的題目優先出現。</p>
         </article>
         <article class="how-card card">
           <span class="how-index">02</span>

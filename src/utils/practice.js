@@ -32,19 +32,34 @@ export function pickWeighted(items, weights, random = Math.random) {
 }
 
 /**
- * 從題庫中加權抽樣，題目不重複。
- * 權重 = 1 + 該題加權評級，答錯過的題目更容易被抽中。
+ * 從題庫抽樣，題目不重複。
+ * 規則：
+ * 1. 先抽尚未練習過的題目，直到該範圍全部練過。
+ * 2. 未練習題不足時，剩餘名額才從已練習題依加權抽選。
+ * 3. 權重 = 1 + 該題加權評級，答錯過的題目更容易被抽中。
  */
 export function sampleQuestions(questions, statsById = {}, count = 10, random = Math.random) {
   const pool = [...questions]
   const picked = []
   const target = Math.min(Math.max(0, count), pool.length)
 
-  while (picked.length < target) {
-    const weights = pool.map((question) => 1 + (statsById[question.id]?.weight ?? 0))
-    const question = pickWeighted(pool, weights, random)
+  const pickFrom = (candidates) => {
+    const weights = candidates.map((question) => 1 + (statsById[question.id]?.weight ?? 0))
+    const question = pickWeighted(candidates, weights, random)
+    candidates.splice(candidates.indexOf(question), 1)
+    return question
+  }
+
+  const unseen = pool.filter((question) => (statsById[question.id]?.attempts ?? 0) === 0)
+
+  while (picked.length < target && unseen.length > 0) {
+    const question = pickFrom(unseen)
     picked.push(question)
     pool.splice(pool.indexOf(question), 1)
+  }
+
+  while (picked.length < target && pool.length > 0) {
+    picked.push(pickFrom(pool))
   }
 
   return picked

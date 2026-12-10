@@ -48,10 +48,53 @@ describe('sampleQuestions', () => {
 
   it('加權高的題目更容易被優先抽中', () => {
     const questions = [{ id: 'weak' }, { id: 'strong' }]
-    const stats = { weak: { weight: 9 }, strong: { weight: 0 } }
+    const stats = {
+      weak: { attempts: 2, weight: 9 },
+      strong: { attempts: 1, weight: 0 },
+    }
     // 第一次抽選時，rng = 0.5 會落在 weak 的區間（權重 10 vs 1）
     const [first] = sampleQuestions(questions, stats, 1, () => 0.5)
     expect(first.id).toBe('weak')
+  })
+
+  it('尚未練習的題目會優先於已練習過的題目', () => {
+    const questions = makeQuestions(5)
+    const stats = {
+      'q-4': { attempts: 2, correct: 1, wrong: 1, weight: 1 },
+      'q-5': { attempts: 1, correct: 1, wrong: 0, weight: 0 },
+    }
+
+    const picked = sampleQuestions(questions, stats, 3, () => 0.5)
+    expect(picked.map((question) => question.id).sort()).toEqual(['q-1', 'q-2', 'q-3'])
+  })
+
+  it('未練習題不足時，剩餘名額才從已練習題抽', () => {
+    const questions = makeQuestions(5)
+    const stats = {
+      'q-1': { attempts: 3, correct: 2, wrong: 1, weight: 2 },
+      'q-2': { attempts: 1, correct: 1, wrong: 0, weight: 0 },
+    }
+
+    const picked = sampleQuestions(questions, stats, 4, () => 0.5)
+    const ids = picked.map((question) => question.id)
+
+    expect(ids).toHaveLength(4)
+    for (const id of ['q-3', 'q-4', 'q-5']) {
+      expect(ids).toContain(id)
+    }
+  })
+
+  it('全部題目都練過後，回到加權抽題', () => {
+    const questions = makeQuestions(3)
+    const stats = {
+      'q-1': { attempts: 1, correct: 1, wrong: 0, weight: 0 },
+      'q-2': { attempts: 1, correct: 1, wrong: 0, weight: 0 },
+      'q-3': { attempts: 1, correct: 1, wrong: 0, weight: 0 },
+    }
+
+    const picked = sampleQuestions(questions, stats, 2)
+    expect(picked).toHaveLength(2)
+    expect(new Set(picked.map((question) => question.id)).size).toBe(2)
   })
 })
 
