@@ -56,6 +56,9 @@ describe('練習流程', () => {
     expect(wrapper.text()).toContain('答錯了')
     expect(wrapper.text()).toContain(`正確答案是 ${question.answer}`)
     expect(progress.statsFor(question.id)).toMatchObject({ attempts: 1, wrong: 1, weight: 1 })
+    expect(wrapper.text()).toContain('學習 Tips')
+    expect(wrapper.text()).toContain(question.explanation)
+    expect(wrapper.findAll('.option-note')).toHaveLength(4)
 
     await wrapper.find('.quiz-actions .btn-primary').trigger('click')
     await flushPromises()

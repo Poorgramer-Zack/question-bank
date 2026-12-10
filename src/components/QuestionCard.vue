@@ -1,5 +1,6 @@
 <script setup>
 import { computed } from 'vue'
+import ExplanationBox from '@/components/ExplanationBox.vue'
 
 const props = defineProps({
   question: { type: Object, required: true },
@@ -59,7 +60,12 @@ function optionMark(letter) {
         @click="$emit('select', letter)"
       >
         <span class="option-letter">{{ letter }}</span>
-        <span class="option-text">{{ text }}</span>
+        <span class="option-body">
+          <span class="option-text">{{ text }}</span>
+          <span v-if="answered && question.optionNotes?.[letter]" class="option-note">
+            {{ question.optionNotes[letter] }}
+          </span>
+        </span>
         <span class="option-mark" aria-hidden="true">{{ optionMark(letter) }}</span>
       </button>
     </div>
@@ -89,6 +95,8 @@ function optionMark(letter) {
         </template>
       </div>
     </Transition>
+
+    <ExplanationBox v-if="answered" :question="question" />
 
     <p class="keyboard-hint">鍵盤：A–D 或 1–4 作答 · Enter 下一題</p>
   </article>
@@ -171,9 +179,25 @@ function optionMark(letter) {
     color 0.16s ease;
 }
 
-.option-text {
+.option-body {
   flex: 1;
+  display: grid;
+  gap: 0.15rem;
   padding-top: 0.1rem;
+}
+
+.option-text {
+  line-height: 1.55;
+}
+
+.option-note {
+  font-size: 0.76rem;
+  line-height: 1.5;
+  color: var(--text-soft);
+}
+
+.option.is-dim .option-note {
+  color: var(--text-soft);
 }
 
 .option-mark {
@@ -215,7 +239,7 @@ function optionMark(letter) {
 }
 
 .option.is-dim {
-  opacity: 0.62;
+  opacity: 0.8;
 }
 
 .feedback {

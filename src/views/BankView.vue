@@ -2,6 +2,7 @@
 import { computed, nextTick, onMounted, ref, watch } from 'vue'
 import { useRoute } from 'vue-router'
 import { useProgressStore } from '@/stores/progress'
+import ExplanationBox from '@/components/ExplanationBox.vue'
 import { allQuestions, subjects } from '@/utils/bank'
 
 const route = useRoute()
@@ -200,10 +201,17 @@ watch(() => route.query, syncFromQuery)
                   :class="{ 'is-answer': letter === question.answer }"
                 >
                   <span class="answer-letter">{{ letter }}</span>
-                  <span class="answer-text">{{ text }}</span>
+                  <span class="answer-body">
+                    <span class="answer-text">{{ text }}</span>
+                    <span v-if="question.optionNotes?.[letter]" class="answer-note">
+                      {{ question.optionNotes[letter] }}
+                    </span>
+                  </span>
                   <span v-if="letter === question.answer" class="chip chip-success">正確答案</span>
                 </li>
               </ul>
+
+              <ExplanationBox :question="question" />
 
               <div v-if="statsOf(question.id).attempts" class="detail-stats">
                 <span>作答 {{ statsOf(question.id).attempts }} 次</span>
@@ -405,8 +413,24 @@ watch(() => route.query, syncFromQuery)
   color: #fff;
 }
 
+.answer-body {
+  flex: 1;
+  display: grid;
+  gap: 0.15rem;
+}
+
 .answer-text {
   flex: 1;
+}
+
+.answer-note {
+  font-size: 0.76rem;
+  line-height: 1.5;
+  color: var(--text-soft);
+}
+
+.answer-list li.is-answer .answer-note {
+  color: color-mix(in srgb, var(--success) 70%, var(--text-soft));
 }
 
 .detail-stats {

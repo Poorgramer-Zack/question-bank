@@ -2,6 +2,7 @@
 import { computed, onMounted, ref } from 'vue'
 import { useRouter } from 'vue-router'
 import ConfettiBurst from '@/components/ConfettiBurst.vue'
+import ExplanationBox from '@/components/ExplanationBox.vue'
 import { usePracticeStore } from '@/stores/practice'
 import { useProgressStore } from '@/stores/progress'
 import { questionById, questionsOfSubject } from '@/utils/bank'
@@ -155,13 +156,20 @@ function practiceAgain() {
               }"
             >
               <span class="review-letter">{{ letter }}</span>
-              <span class="review-text">{{ text }}</span>
+              <span class="review-body">
+                <span class="review-text">{{ text }}</span>
+                <span v-if="item.question.optionNotes?.[letter]" class="review-note">
+                  {{ item.question.optionNotes[letter] }}
+                </span>
+              </span>
               <span v-if="letter === item.question.answer" class="chip chip-success">正確答案</span>
               <span v-else-if="letter === item.answer.selected" class="chip chip-danger"
                 >你的答案</span
               >
             </li>
           </ul>
+
+          <ExplanationBox :question="item.question" />
         </li>
       </ul>
     </section>
@@ -397,8 +405,24 @@ function practiceAgain() {
   color: #fff;
 }
 
+.review-body {
+  flex: 1;
+  display: grid;
+  gap: 0.15rem;
+}
+
 .review-text {
   flex: 1;
+}
+
+.review-note {
+  font-size: 0.76rem;
+  line-height: 1.5;
+  color: var(--text-soft);
+}
+
+.review-options li.is-correct .review-note {
+  color: color-mix(in srgb, var(--success) 70%, var(--text-soft));
 }
 
 .all-correct {

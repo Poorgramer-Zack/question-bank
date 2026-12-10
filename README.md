@@ -9,6 +9,7 @@
 - 題庫查詢：可用關鍵字搜尋題目與選項、切換科目，並依學習狀態（尚未練習、有錯題、已熟練）篩選。練習過的題目會顯示正確率與加權。
 - 練習模式：可選 10 到 50 題（10 的倍數），隨機抽題且不重複。
 - 即時糾錯：選錯的當下就標出正確答案，不用等整份寫完。
+- 學習 Tips：作答後解釋正確答案的原因，並逐一說明每個選項的重點。
 - 結果與檢討：練習結束顯示分數、答對與答錯題數，並列出錯題檢討，可再練一次。
 - 錯題加權複習：答錯 +1，答對 -0.5；上限 10，最低 0。加權越高，下一輪越容易被抽中。
 - 深色模式：可切換，偏好會記住。
@@ -50,7 +51,7 @@ push 到 `main` 會觸發 GitHub Actions（`.github/workflows/deploy.yml`）：
 
 程式入口是 `src/main.js`，路由設定在 `src/router/index.js`。
 
-- `src/assets`：兩份來源 PDF、整理好的 `questions.json`、全域樣式。
+- `src/assets`：兩份來源 PDF、整理好的 `questions.json`、題目解析 `explanations.json`、全域樣式。
 - `src/utils`：題庫載入（`bank.js`）與抽題、加權、計分等純函式（`practice.js`）。
 - `src/stores`：Pinia store。`practice` 管本次練習，`progress` 管累積學習紀錄。
 - `src/views`：四個頁面。Home 首頁、Bank 題庫查詢、Practice 練習、Result 結果。

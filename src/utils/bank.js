@@ -1,10 +1,12 @@
 import bank from '@/assets/questions.json'
+import explanations from '@/assets/explanations.json'
 
 export const subjects = bank.subjects
 
 export const allQuestions = bank.subjects.flatMap((subject) =>
   subject.questions.map((question) => ({
     ...question,
+    ...(explanations[question.id] ?? {}),
     subjectId: subject.id,
     subjectName: subject.name,
   })),
