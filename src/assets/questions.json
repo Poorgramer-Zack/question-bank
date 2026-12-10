@@ -1,0 +1,1217 @@
+{
+  "title": "AI 智慧製造與物聯網應用班 題庫",
+  "subjects": [
+    {
+      "id": "basics",
+      "name": "物聯網基礎架構概論",
+      "questions": [
+        {
+          "id": "basics-1",
+          "number": 1,
+          "text": "下列何者不屬於振動感應器之振動系統的元素？",
+          "options": {
+            "A": "彈簧",
+            "B": "衰減器",
+            "C": "質量",
+            "D": "電池"
+          },
+          "answer": "D"
+        },
+        {
+          "id": "basics-2",
+          "number": 2,
+          "text": "下列哪一個技術屬於物聯網的感知層技術？",
+          "options": {
+            "A": "RFID",
+            "B": "GPRS",
+            "C": "OFDM",
+            "D": "CSMA"
+          },
+          "answer": "A"
+        },
+        {
+          "id": "basics-3",
+          "number": 3,
+          "text": "常見的跳舞機是在踏墊下方放置何種感測器以偵測踏踏的動作？",
+          "options": {
+            "A": "超音波感測器",
+            "B": "紅外線感測器",
+            "C": "壓力感測器",
+            "D": "三軸加速度計"
+          },
+          "answer": "C"
+        },
+        {
+          "id": "basics-4",
+          "number": 4,
+          "text": "下列哪一項不是感測器的特性？",
+          "options": {
+            "A": "低成本",
+            "B": "具 GPS",
+            "C": "低耗能",
+            "D": "體積小"
+          },
+          "answer": "B"
+        },
+        {
+          "id": "basics-5",
+          "number": 5,
+          "text": "下列何種運作方式無法有效延長無線感測網路的生命期？",
+          "options": {
+            "A": "佈建大量感測器，感測器與鄰近的感測器協調，輪流醒來進行感測任務",
+            "B": "感測器在空間時，可進入睡眠模式",
+            "C": "感測器盡量用遠距離傳輸，以較快傳抵目的地",
+            "D": "減少感測器醒來運作的時間及頻率"
+          },
+          "answer": "C"
+        },
+        {
+          "id": "basics-6",
+          "number": 6,
+          "text": "腦電圖是通過腦波感測器，將人體腦部自身產生的微弱生物電於 ______ 收集，並放大紀錄而得到的曲線圖。",
+          "options": {
+            "A": "頭皮處",
+            "B": "頭髮處",
+            "C": "鼻毛處",
+            "D": "耳朵處"
+          },
+          "answer": "A"
+        },
+        {
+          "id": "basics-7",
+          "number": 7,
+          "text": "圖像感測器（Image Sensor）是一種將光學圖像轉換成電子訊號的設備。分為以下哪兩種？",
+          "options": {
+            "A": "CCD & FX",
+            "B": "CMOS & CCD",
+            "C": "FX & RX",
+            "D": "RX & CMOS"
+          },
+          "answer": "B"
+        },
+        {
+          "id": "basics-8",
+          "number": 8,
+          "text": "G-Sensor 可用來偵測下列何者的物理特性？",
+          "options": {
+            "A": "壓力",
+            "B": "運動角速度",
+            "C": "加速度",
+            "D": "溫度"
+          },
+          "answer": "C"
+        },
+        {
+          "id": "basics-9",
+          "number": 9,
+          "text": "常見的指紋感測器種類，包括以下哪幾種？",
+          "options": {
+            "A": "半導體式和壓感式",
+            "B": "光學式和半導體式",
+            "C": "壓感式和光學式",
+            "D": "光學式和熱感式"
+          },
+          "answer": "B"
+        },
+        {
+          "id": "basics-10",
+          "number": 10,
+          "text": "相較於指紋辨識，虹膜辨識的特性為以下何者？",
+          "options": {
+            "A": "較不易被偽造",
+            "B": "器材價格較便宜",
+            "C": "運算較簡單",
+            "D": "使用較普及"
+          },
+          "answer": "A"
+        },
+        {
+          "id": "basics-11",
+          "number": 11,
+          "text": "RFID 通訊原理中，電磁耦合分為哪兩種？",
+          "options": {
+            "A": "間接耦合（Indirective Coupling）和回波散射耦合（Electromagnetic Backscatter Coupling）",
+            "B": "感應式耦合（Inductive Coupling）和反向散射耦合（Electromagnetic Backscatter Coupling）",
+            "C": "電容耦合（Capacitance Coupling）和遠場耦合（Far Field Coupling）",
+            "D": "近場耦合（Near Field Coupling）和集中耦合（Central Coupling）"
+          },
+          "answer": "B"
+        },
+        {
+          "id": "basics-12",
+          "number": 12,
+          "text": "RFID 的通訊原理是依據電場和磁場的變化產生電能，因此下列關於感應式耦合（Inductive Coupling）及回波散射耦合（Electromagnetic Backscatter Coupling）的敘述，何者正確？",
+          "options": {
+            "A": "低頻（LF）和微波（MW）RFID 的讀取方式是採用回波散射耦合",
+            "B": "低頻（LF）和高頻（HF）RFID 的讀取方式是採用感應式耦合",
+            "C": "高頻（HF）和微波（MW）RFID 的讀取方式是採用回波散射耦合",
+            "D": "高頻（HF）和超高頻（UHF）RFID 的讀取方式是採用感應式耦合"
+          },
+          "answer": "B"
+        },
+        {
+          "id": "basics-13",
+          "number": 13,
+          "text": "射頻辨識（RFID）標籤依其電源供應形式可分成數類，以下何者不在其中？",
+          "options": {
+            "A": "主動類",
+            "B": "被動類",
+            "C": "半被動類",
+            "D": "遙控類"
+          },
+          "answer": "D"
+        },
+        {
+          "id": "basics-14",
+          "number": 14,
+          "text": "關於讀取射頻辨識（RFID）標籤，下列敘述何者不正確？",
+          "options": {
+            "A": "RFID 標籤無需視線接觸即可讀取",
+            "B": "RFID 標籤只能於 10 公分內讀取",
+            "C": "RFID 標籤可於水中讀取",
+            "D": "RFID 標籤可植入紙箱中讀取"
+          },
+          "answer": "B"
+        },
+        {
+          "id": "basics-15",
+          "number": 15,
+          "text": "要避免假酒混清市場，某廠商決定於酒瓶蓋加入 RFID 技術，以辨識真偽。其技術原理最可能是？",
+          "options": {
+            "A": "以 RFID 技術使得瓶蓋無法蓋回",
+            "B": "瓶蓋有開啟次數計數器",
+            "C": "以 RFID 技術辨識酒精濃度",
+            "D": "瓶蓋連接瓶身成為 RFID 標籤天線一部分，因天線斷裂而無法讀取"
+          },
+          "answer": "D"
+        },
+        {
+          "id": "basics-16",
+          "number": 16,
+          "text": "常見的物聯網傳輸協定 RESTful 是基於何種通訊協定？",
+          "options": {
+            "A": "UDP",
+            "B": "HTTP",
+            "C": "JSON",
+            "D": "CoAP"
+          },
+          "answer": "B"
+        },
+        {
+          "id": "basics-17",
+          "number": 17,
+          "text": "以下何者並非物聯網通訊協定中常見的互動行為？",
+          "options": {
+            "A": "DISCOVER",
+            "B": "FLOODING",
+            "C": "READ/WRITE",
+            "D": "TRIGGER"
+          },
+          "answer": "B"
+        },
+        {
+          "id": "basics-18",
+          "number": 18,
+          "text": "請問以下何種網路設備不能隔開碰撞領域（Collision Domain）？",
+          "options": {
+            "A": "第二層交換器（Layer2 Switch）",
+            "B": "路由器（Router）",
+            "C": "橋接器（Bridge）",
+            "D": "集線器（Hub）"
+          },
+          "answer": "D"
+        },
+        {
+          "id": "basics-19",
+          "number": 19,
+          "text": "關於 UDP（User Datagram Protocol），以下敘述何者不正確？",
+          "options": {
+            "A": "傳送端傳送資料後，不會期望收到回應（ACK）",
+            "B": "傳資料前無須進行三向交握（Three-way Handshake）的過程",
+            "C": "UDP Header 內具有序號（Sequence Number）與時戳（Timestamp）等欄位，以提供封包遺失及延遲時間的統計",
+            "D": "可支援多播（Multicast）"
+          },
+          "answer": "C"
+        },
+        {
+          "id": "basics-20",
+          "number": 20,
+          "text": "物聯網網路層運用到的通訊技術中，何者使用到 2.4GHz 的頻帶？",
+          "options": {
+            "A": "IEEE 802.15.6",
+            "B": "Bluetooth",
+            "C": "Zigbee",
+            "D": "以上皆是"
+          },
+          "answer": "D"
+        },
+        {
+          "id": "basics-21",
+          "number": 21,
+          "text": "IEEE 802.15.4 的操作頻率範圍，在 2.4GHz 範圍和下列哪一種通訊技術有很大的重疊，以致互相干擾情況較為嚴重？",
+          "options": {
+            "A": "Ethernet",
+            "B": "FDDH",
+            "C": "SubGHz",
+            "D": "Wi-Fi"
+          },
+          "answer": "D"
+        },
+        {
+          "id": "basics-22",
+          "number": 22,
+          "text": "下列何者不是感測器網路（WSN）執行面的主要工作？",
+          "options": {
+            "A": "分配服務（dispatch service）",
+            "B": "感測管理（sensors management）",
+            "C": "程序結構（procedural structure）",
+            "D": "感測器作業系統（sensor operating system）"
+          },
+          "answer": "B"
+        },
+        {
+          "id": "basics-23",
+          "number": 23,
+          "text": "下列何者為 ZigBee 網路典型的通訊架構？",
+          "options": {
+            "A": "Puling",
+            "B": "Linear",
+            "C": "Peer to Peer",
+            "D": "Hierarchical"
+          },
+          "answer": "D"
+        },
+        {
+          "id": "basics-24",
+          "number": 24,
+          "text": "下列何者不是短距離無線通訊技術？",
+          "options": {
+            "A": "Zigbee",
+            "B": "紅外線",
+            "C": "電信網路",
+            "D": "藍牙"
+          },
+          "answer": "C"
+        },
+        {
+          "id": "basics-25",
+          "number": 25,
+          "text": "在無線區域網路裡，使用什麼機制來存取網路及避免碰撞的發生？",
+          "options": {
+            "A": "CSMA/CA",
+            "B": "OFDMA",
+            "C": "CSMA/CD",
+            "D": "TDMA"
+          },
+          "answer": "A"
+        },
+        {
+          "id": "basics-26",
+          "number": 26,
+          "text": "電磁波可以分成三類，無線電波屬於下列何者？",
+          "options": {
+            "A": "游離輻射",
+            "B": "有熱效應的非游離輻射",
+            "C": "無熱效應的非游離輻射",
+            "D": "熱電能輻射"
+          },
+          "answer": "C"
+        },
+        {
+          "id": "basics-27",
+          "number": 27,
+          "text": "在設計 UHF 頻段的 RFID 相關設備時，下列何者需考慮符合當地無線法規的要求？",
+          "options": {
+            "A": "讀取器最大 EIRP 輸出",
+            "B": "跳頻速率/序列",
+            "C": "混附發射傳輸",
+            "D": "以上皆是"
+          },
+          "answer": "D"
+        },
+        {
+          "id": "basics-28",
+          "number": 28,
+          "text": "市面上販售的「高斯計」，較不適合用於量測下列何者設備？",
+          "options": {
+            "A": "電力設施",
+            "B": "行動基地台",
+            "C": "家電",
+            "D": "燈具"
+          },
+          "answer": "B"
+        },
+        {
+          "id": "basics-29",
+          "number": 29,
+          "text": "下列何者不屬於「非游離輻射」？",
+          "options": {
+            "A": "靜電磁場",
+            "B": "射頻",
+            "C": "微波",
+            "D": "X 射線"
+          },
+          "answer": "D"
+        },
+        {
+          "id": "basics-30",
+          "number": 30,
+          "text": "下列哪種材料可以用來控制與阻擋電磁波的傳遞？",
+          "options": {
+            "A": "玻璃",
+            "B": "厚紙板",
+            "C": "水",
+            "D": "細鐵絲網"
+          },
+          "answer": "D"
+        },
+        {
+          "id": "basics-31",
+          "number": 31,
+          "text": "以下何者為物聯網平台提供大量資料儲存的技術方法？",
+          "options": {
+            "A": "Cooperation Service",
+            "B": "RDBS（Rational Database Management System）",
+            "C": "NoSQL",
+            "D": "Memory Cache"
+          },
+          "answer": "C"
+        },
+        {
+          "id": "basics-32",
+          "number": 32,
+          "text": "以下何者並非為物聯網平台中，負責提供服務之間溝通協調的關鍵技術？",
+          "options": {
+            "A": "Apache ZooKeeper",
+            "B": "Consul",
+            "C": "Pacemaker",
+            "D": "Redis/Memcached"
+          },
+          "answer": "C"
+        },
+        {
+          "id": "basics-33",
+          "number": 33,
+          "text": "以下何者並非物聯網雲端平台所需具備的架構設計特性？",
+          "options": {
+            "A": "線性拓展的基礎",
+            "B": "資訊安全的管控",
+            "C": "個資識別的能力",
+            "D": "提供各種裝置的通訊協定接口"
+          },
+          "answer": "C"
+        },
+        {
+          "id": "basics-34",
+          "number": 34,
+          "text": "以下何者為 NoSQL 的主要概念解釋？",
+          "options": {
+            "A": "Not Only SQL",
+            "B": "Never Use SQL",
+            "C": "No More SQL",
+            "D": "Never Operate SQL"
+          },
+          "answer": "A"
+        },
+        {
+          "id": "basics-35",
+          "number": 35,
+          "text": "下列何者不是物聯網雲端平台主要的設計方向？",
+          "options": {
+            "A": "建立物聯網裝置共通的通訊方法與格式",
+            "B": "建立物聯網裝置的硬體設計共同標準",
+            "C": "提供物聯網裝置儲存數據與反向控制的能力",
+            "D": "提供物聯網裝置之間溝通與連動的流程方法"
+          },
+          "answer": "B"
+        },
+        {
+          "id": "basics-36",
+          "number": 36,
+          "text": "關於智慧門票，下列敘述何者不正確？",
+          "options": {
+            "A": "可以防止遊客在不當場合飲食",
+            "B": "可以用來做場館人數控制",
+            "C": "可以協助遊客參觀園區",
+            "D": "可於門票嵌入 RFID 標籤"
+          },
+          "answer": "A"
+        },
+        {
+          "id": "basics-37",
+          "number": 37,
+          "text": "作業系統虛擬化的功能，不包含下列何者？",
+          "options": {
+            "A": "集中化管理",
+            "B": "備份備援",
+            "C": "讓資料公開",
+            "D": "快速佈建"
+          },
+          "answer": "C"
+        },
+        {
+          "id": "basics-38",
+          "number": 38,
+          "text": "以下何者不是伺服器虛擬化的主要類別？",
+          "options": {
+            "A": "全虛擬化",
+            "B": "半虛擬化",
+            "C": "硬體支援虛擬化",
+            "D": "軟體虛擬化"
+          },
+          "answer": "D"
+        },
+        {
+          "id": "basics-39",
+          "number": 39,
+          "text": "針對物聯網與行動應用趨勢所面臨的問題，下列敘述何者不正確？",
+          "options": {
+            "A": "技術應用發展多元，然而標準未統一",
+            "B": "物聯網行動應用無法提升服務的便捷性",
+            "C": "若應用未達經濟規模將無法降低營運成本",
+            "D": "資訊安全有待強化"
+          },
+          "answer": "B"
+        },
+        {
+          "id": "basics-40",
+          "number": 40,
+          "text": "以下何者不是智慧電網系統的主要部分？",
+          "options": {
+            "A": "產生",
+            "B": "分配",
+            "C": "消費",
+            "D": "耗損"
+          },
+          "answer": "D"
+        },
+        {
+          "id": "basics-41",
+          "number": 41,
+          "text": "下列何者符合以下所描述之物聯網應用情境：醫院提供持續性醫療照護病患的服務，保持醫院與病患之間的連繫，減輕病患及家屬出院後的焦慮，同時協助病患使其殘障和疾病的損害程度減至最低？",
+          "options": {
+            "A": "遠距救助",
+            "B": "遠距醫療",
+            "C": "遠距監控",
+            "D": "遠距照護"
+          },
+          "answer": "D"
+        },
+        {
+          "id": "basics-42",
+          "number": 42,
+          "text": "智慧家庭的控制系統當中，下列哪一項不屬於人性化控制的體現？",
+          "options": {
+            "A": "利用紅外線感測器偵測出入口，並適時的發出警報",
+            "B": "利用遙控器來調整音響音量大小",
+            "C": "利用溫濕度感測器來控制空調的開關與否",
+            "D": "利用光感測器來控制室內照明系統"
+          },
+          "answer": "B"
+        },
+        {
+          "id": "basics-43",
+          "number": 43,
+          "text": "關於物聯網，下列敘述何者不正確？",
+          "options": {
+            "A": "於路燈，可使用光敏電阻感測日光照射度來開關燈泡",
+            "B": "於軍事，可自動偵測並啟動防衛系統，以便攔截來襲的飛彈",
+            "C": "於課堂，使用電腦連接投影機上課",
+            "D": "於農業，使用濕度計以改變每次灑水量與頻率"
+          },
+          "answer": "C"
+        },
+        {
+          "id": "basics-44",
+          "number": 44,
+          "text": "行動支付的解決方案，可透過下列何種技術來達成？",
+          "options": {
+            "A": "NFC（近場通訊）/ WAP（無線應用協定）",
+            "B": "RFID（無線射頻識別）",
+            "C": "SMS（簡訊）與 USSD（非結構化補充資料）",
+            "D": "以上皆是"
+          },
+          "answer": "D"
+        },
+        {
+          "id": "basics-45",
+          "number": 45,
+          "text": "iBeacon 在物聯網中，扮演著室內定位服務的角色，下列哪一項應用服務適用於 iBeacon 技術？",
+          "options": {
+            "A": "商品結帳系統",
+            "B": "當顧客走到商品架旁時，手機自動會顯示折價的商品",
+            "C": "倉庫盤點系統",
+            "D": "商場的防盜系統"
+          },
+          "answer": "B"
+        },
+        {
+          "id": "basics-46",
+          "number": 46,
+          "text": "下列何者是 EPC 標籤資料「Partition」值最主要的功能？",
+          "options": {
+            "A": "判斷 GS1 公司前置碼（GS1 Company Prefix）的長度",
+            "B": "區隔資料欄位",
+            "C": "判斷標籤的長度",
+            "D": "保留安全空間"
+          },
+          "answer": "A"
+        },
+        {
+          "id": "basics-47",
+          "number": 47,
+          "text": "下列何者為 EPCglobal 中定義 UHF Class-1 Gen-2 標籤所使用頻率？",
+          "options": {
+            "A": "13.56MHz",
+            "B": "860MHz ~ 960MHz",
+            "C": "96MHz",
+            "D": "96MHz ~ 196MHz"
+          },
+          "answer": "B"
+        },
+        {
+          "id": "basics-48",
+          "number": 48,
+          "text": "有關讀取器管理（Reader Management）介面的功能，下列敘述何者不正確？",
+          "options": {
+            "A": "可以搜尋 RFID 讀取器例如身份、天線數量等",
+            "B": "可以控制 RFID 讀取器的設定，例如啟動/關閉特定天線",
+            "C": "可以搜尋網路連結，但無法管理 RFID 讀取器組態設定",
+            "D": "可以監控 RFID 讀取器的作業狀態，例如讀取的標籤數量"
+          },
+          "answer": "C"
+        },
+        {
+          "id": "basics-49",
+          "number": 49,
+          "text": "在 EPCglobal 架構裡，下列何者為 Identify 識別層包含的元件？",
+          "options": {
+            "A": "Tag Data Standard、Tag Data Translation、EPCIS",
+            "B": "EPC Gen2 HF Air Protocol、ALE、Tag Data Standard",
+            "C": "EPC Gen2 UHF Air Protocol、Tag Data Standard、Tag Data Translation",
+            "D": "ONS、ALE、EPC Gen2 UHF Air Protocol"
+          },
+          "answer": "C"
+        },
+        {
+          "id": "basics-50",
+          "number": 50,
+          "text": "一家大型國際零售商，其配送中心、各商店門市與後方倉庫，紙箱皆貼附 EPC RFID 標籤，且均架設 RFID 讀取器結合倉儲管理與 POS 系統應用等。近日一家藥品供應商通知某批阿斯匹靈有問題，要求緊急下架銷毀。請問此零售商可如何同步定位，並找到此批 RFID 貼標的貨物？",
+          "options": {
+            "A": "倉庫查詢統一編號，確認貨物下架",
+            "B": "倉庫查詢料號，確認貨物下架",
+            "C": "倉庫盤點讀取 RFID 標籤 TID 碼，確認貨物下架",
+            "D": "倉庫盤點讀取 RFID 標籤 EPC 碼，確認貨物下架"
+          },
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "id": "applications",
+      "name": "物聯網系統與應用",
+      "questions": [
+        {
+          "id": "applications-1",
+          "number": 1,
+          "text": "關於物聯網之感知層，下列敘述何者正確？",
+          "options": {
+            "A": "RFID 及感測器屬於感知層",
+            "B": "感測器閘道屬於感知層",
+            "C": "無線網路屬於感知層",
+            "D": "物聯網雲端平台屬於感知層"
+          },
+          "answer": "A"
+        },
+        {
+          "id": "applications-2",
+          "number": 2,
+          "text": "欲於智慧型手機上撰寫水平儀應用程式，採用下列何種感測元件最為合適？",
+          "options": {
+            "A": "電子羅盤",
+            "B": "三軸加速規",
+            "C": "陀螺儀",
+            "D": "雷射測距儀"
+          },
+          "answer": "C"
+        },
+        {
+          "id": "applications-3",
+          "number": 3,
+          "text": "規劃物聯網中的感測器節點，首要的考慮要素為何？",
+          "options": {
+            "A": "高資料傳輸率",
+            "B": "低功耗",
+            "C": "高度加密",
+            "D": "搭配高效能處理器"
+          },
+          "answer": "B"
+        },
+        {
+          "id": "applications-4",
+          "number": 4,
+          "text": "「氣象用溫濕度感測器」每十秒回報一次資料，氣象報告每一個小時更新一次資料。請問，感測器的資料在哪一個層面做資料過濾，是比較適合的？",
+          "options": {
+            "A": "資料收集器。資料收集器收集所有資料後，過濾重複的資料再往中央伺服器傳遞",
+            "B": "中央伺服器。資料收集器傳遞所有資料給中央伺服器後，再由中央伺服器過濾重複資料，再儲存至資料庫內",
+            "C": "資料庫。資料收集器與中央伺服器均不做過濾，將資料完整的儲存在資料庫內",
+            "D": "氣象報告應該每十秒更新一次資料"
+          },
+          "answer": "A"
+        },
+        {
+          "id": "applications-5",
+          "number": 5,
+          "text": "在選擇 RFID 標籤時，下面哪一個不是考量因素之一？",
+          "options": {
+            "A": "讀取距離",
+            "B": "晶片記憶體容量",
+            "C": "貼附物品材質",
+            "D": "是否可以識別"
+          },
+          "answer": "D"
+        },
+        {
+          "id": "applications-6",
+          "number": 6,
+          "text": "台灣 ETC 採用 ISO18000-6C 國際標準與超高頻 RFID 技術。請問，閘門上的讀取器感應到汽車上的 RFID 標籤後，較適合使用哪一種網路技術將資訊傳遞到後端系統，以進一步做計費演算？",
+          "options": {
+            "A": "衛星網路",
+            "B": "以光纖或乙太網為基礎的有線網路",
+            "C": "Wi-Fi 無線網路",
+            "D": "Modbus"
+          },
+          "answer": "B"
+        },
+        {
+          "id": "applications-7",
+          "number": 7,
+          "text": "下列何者不是室內定位較常使用的技術？",
+          "options": {
+            "A": "Beacon",
+            "B": "Wi-Fi",
+            "C": "RFID",
+            "D": "GPS"
+          },
+          "answer": "D"
+        },
+        {
+          "id": "applications-8",
+          "number": 8,
+          "text": "物聯網「感知層」技術中，主要可分為感測技術與辨識技術，下列何者不屬於感測技術？",
+          "options": {
+            "A": "亮度",
+            "B": "RFID",
+            "C": "壓力",
+            "D": "溫度"
+          },
+          "answer": "B"
+        },
+        {
+          "id": "applications-9",
+          "number": 9,
+          "text": "下列何者不是 LoRa 的特色？",
+          "options": {
+            "A": "低成本",
+            "B": "速度快",
+            "C": "長距離",
+            "D": "低功耗"
+          },
+          "answer": "B"
+        },
+        {
+          "id": "applications-10",
+          "number": 10,
+          "text": "繼電器線圈未通電時處於斷開狀態，稱為？",
+          "options": {
+            "A": "常閉觸點（NO）",
+            "B": "常開觸點（NO）",
+            "C": "常開觸點（NC）",
+            "D": "常閉觸點（NC）"
+          },
+          "answer": "B"
+        },
+        {
+          "id": "applications-11",
+          "number": 11,
+          "text": "當您的物聯網裝置一直無法連上網路分享器時，可能的問題為何？",
+          "options": {
+            "A": "分享器電量充足",
+            "B": "物聯網裝置電量充足",
+            "C": "選錯網路分享器",
+            "D": "分享器密碼輸入正確"
+          },
+          "answer": "C"
+        },
+        {
+          "id": "applications-12",
+          "number": 12,
+          "text": "採用低頻 RFID 系統管理放牧羊隻，若每次一隻羊通過閘門皆可順利讀取，若同時有兩隻羊通過閘門時，卻一隻也讀不到，請問最有可能的原因為何？",
+          "options": {
+            "A": "讀卡機的天線故障",
+            "B": "系統未採用防碰撞機制",
+            "C": "兩隻羊互相擋住對方的標籤",
+            "D": "兩隻羊身上的標籤 UID 相同"
+          },
+          "answer": "B"
+        },
+        {
+          "id": "applications-13",
+          "number": 13,
+          "text": "下面哪一種最能正確判斷 RFID 系統是否有正常讀取標籤？",
+          "options": {
+            "A": "在天線上黏貼一個「椿腳」標籤，並在系統查看椿腳標籤是否一直被讀取",
+            "B": "查看讀取器電源燈是否亮起",
+            "C": "使用 ping 指令查看讀取器網路連結是否正常",
+            "D": "查看讀取器天線連接線是否有旋緊"
+          },
+          "answer": "A"
+        },
+        {
+          "id": "applications-14",
+          "number": 14,
+          "text": "有個透過 iBeacon 推播在地優惠的物聯網應用。突然有一天，發現同一個地點有些人可以收到推播，有些人無法收到推播，可能是哪個原因？",
+          "options": {
+            "A": "iBeacon 沒電了",
+            "B": "沒收到推播的人，是因為沒開 GPS",
+            "C": "沒收到推播的人，是因為沒開推播的權限",
+            "D": "沒收到推播的人，是因為沒有打開 APP"
+          },
+          "answer": "C"
+        },
+        {
+          "id": "applications-15",
+          "number": 15,
+          "text": "YouBike 突然在某天全台都無法提供租借服務，請問哪一個是最可能的原因？",
+          "options": {
+            "A": "車柱的讀取器壞掉了",
+            "B": "部份車柱過於老舊",
+            "C": "颱風天把車柱吹壞了",
+            "D": "伺服器負荷量超過了，導致讀取資料無法即時處理"
+          },
+          "answer": "D"
+        },
+        {
+          "id": "applications-16",
+          "number": 16,
+          "text": "裝置於西部沿海空曠地某一十字路口交通號誌桿頂端的監視鏡頭偶爾會發生車牌無法辨識的情況，下列何者不是可能的原因？",
+          "options": {
+            "A": "光線不佳",
+            "B": "車牌不乾淨",
+            "C": "監視鏡頭被雜物遮蔽",
+            "D": "監視器沒電了"
+          },
+          "answer": "D"
+        },
+        {
+          "id": "applications-17",
+          "number": 17,
+          "text": "如果客戶的 RFID 系統突然完全無法讀取標籤，你該做的第一件事？",
+          "options": {
+            "A": "安裝新的韌體",
+            "B": "聯絡讀取器廠商尋求協助",
+            "C": "將讀取器重新開機",
+            "D": "更換讀取器天線"
+          },
+          "answer": "C"
+        },
+        {
+          "id": "applications-18",
+          "number": 18,
+          "text": "下列何種材料適合用來阻絕兩個鄰近辨識區域的訊號干擾？",
+          "options": {
+            "A": "厚紙板",
+            "B": "吸音泡棉",
+            "C": "金屬板",
+            "D": "以上皆非"
+          },
+          "answer": "C"
+        },
+        {
+          "id": "applications-19",
+          "number": 19,
+          "text": "把 HF RFID 系統應用在一個四周充滿金屬的生產線上，應如何提高讀取率？",
+          "options": {
+            "A": "使用 VSWR 電橋去調校天線頻率在 13.56MHz",
+            "B": "提供遮蔽裝置",
+            "C": "改用超高頻系統",
+            "D": "無法改善"
+          },
+          "answer": "A"
+        },
+        {
+          "id": "applications-20",
+          "number": 20,
+          "text": "客戶裝置傳感設備的網路通訊品質不良容易斷訊，導致資料無法完整被搜集，你應該使用下列何種通訊協定，以改善上述的情況？",
+          "options": {
+            "A": "MQTT",
+            "B": "WebSocket",
+            "C": "Http",
+            "D": "以上皆非"
+          },
+          "answer": "A"
+        },
+        {
+          "id": "applications-21",
+          "number": 21,
+          "text": "關於物聯網安全，下列敘述何者不正確？",
+          "options": {
+            "A": "複雜性是實現物聯網有效安全性的最大障礙之一",
+            "B": "保護物聯網安全與保護一般網路的安全沒有太多不同",
+            "C": "物聯網中的設備有可能會因為通過 VPN 存取而為企業網路帶來一些額外的風險",
+            "D": "物聯網的頻寬需求問題，比安全問題更為重要"
+          },
+          "answer": "D"
+        },
+        {
+          "id": "applications-22",
+          "number": 22,
+          "text": "在賣場商品貼附 RFID 標籤進行盤點結帳時，為保障購買顧客的資料以避免侵犯個人隱私或導致機密外洩，在 EPC UHF GEN2 標準中，可在結完帳的 RFID 貨物標籤使用哪個指令以永久銷毀資料，避免標籤再次被查詢？",
+          "options": {
+            "A": "Access 指令",
+            "B": "Kill 指令",
+            "C": "Delete 指令",
+            "D": "Write 指令"
+          },
+          "answer": "B"
+        },
+        {
+          "id": "applications-23",
+          "number": 23,
+          "text": "下列何種備份系統，可於上次執行「完整備份」後，針對異動的檔案進行備份？",
+          "options": {
+            "A": "備份伺服器（Backup Server）",
+            "B": "增量備份（Incremental Backup）",
+            "C": "差異備份（Differential Backup）",
+            "D": "資料庫系統（Database System）"
+          },
+          "answer": "C"
+        },
+        {
+          "id": "applications-24",
+          "number": 24,
+          "text": "欲採用無線網路建置物聯網的網路層，使裝置之間可以互相連線，應採用下列何者協定？",
+          "options": {
+            "A": "WEP",
+            "B": "WPA",
+            "C": "WTLS",
+            "D": "WAP"
+          },
+          "answer": "D"
+        },
+        {
+          "id": "applications-25",
+          "number": 25,
+          "text": "悠遊卡推出記名服務，實質上就是把卡片的編號與持有人的身份個資綁定在一起，例如 UID: 6F304911 是王小明所有，有心人士只要竊取這項資料，就能知道許多王小明的相關資訊。這些資訊不包括下列何者？",
+          "options": {
+            "A": "王小明在什麼時候搭乘哪一站的捷運",
+            "B": "王小明在什麼時候於哪個停車場使用悠遊卡停車",
+            "C": "王小明在什麼時候領到多少薪水",
+            "D": "王小明在什麼時候於哪個便利商店使用悠遊卡消費"
+          },
+          "answer": "C"
+        },
+        {
+          "id": "applications-26",
+          "number": 26,
+          "text": "物聯網底層硬體常使用 Raspberry Pi 板，其主要特色為下列何者？",
+          "options": {
+            "A": "硬體價格低",
+            "B": "支援開源軟體，有利於應用功能開發",
+            "C": "運算功能強",
+            "D": "可進行 1080p 高畫質播放"
+          },
+          "answer": "B"
+        },
+        {
+          "id": "applications-27",
+          "number": 27,
+          "text": "下列哪一個硬體規格，由於缺乏必要的硬體文件，在最嚴格定義之下並不屬於開源硬體（Open Source Hardware）？",
+          "options": {
+            "A": "Arduino Uno",
+            "B": "Raspberry Pi",
+            "C": "Intel Edison",
+            "D": "BeagleBone Black"
+          },
+          "answer": "B"
+        },
+        {
+          "id": "applications-28",
+          "number": 28,
+          "text": "如果 Arduino 的硬體設計採用創用 CC 姓名標示-相同方式分享（Creative Commons Attribution Share-Alike）授權，以下描述何者正確？",
+          "options": {
+            "A": "使用硬體設計於商業目的，需要額外取得授權許可",
+            "B": "修改硬體設計於商業目的，需要額外取得授權許可",
+            "C": "製造一樣的硬體，不論商用與否皆需要額外付費申請",
+            "D": "以上皆非"
+          },
+          "answer": "D"
+        },
+        {
+          "id": "applications-29",
+          "number": 29,
+          "text": "如果想設計一個能使用 OpenCV 的函式庫做人臉偵測的系統，請問以下哪種硬體無法達到這種功能？",
+          "options": {
+            "A": "Arduino Uno",
+            "B": "Intel Edison",
+            "C": "Raspberry Pi",
+            "D": "STM32F4DISCOVERY"
+          },
+          "answer": "A"
+        },
+        {
+          "id": "applications-30",
+          "number": 30,
+          "text": "下列哪一種硬體可安裝 Microsoft Windows 10 IoT Core？",
+          "options": {
+            "A": "Arduino YUN",
+            "B": "Intel Edison",
+            "C": "Raspberry Pi 3",
+            "D": "BeagleBone Black"
+          },
+          "answer": "C"
+        },
+        {
+          "id": "applications-31",
+          "number": 31,
+          "text": "以下對於微控制器數位 I/O 腳位的說明，何者有誤？",
+          "options": {
+            "A": "若要將某 I/O 腳位外接按鈕，偵測其是否按下，則將其設定為輸入，並啟用內部上拉電阻，另一端直接接到地電位（GND）即可",
+            "B": "串接適當的電阻後，可以直接驅動 LED",
+            "C": "設定為輸入的腳位將是低阻抗",
+            "D": "兩個設為輸出的腳位直接連接，且邏輯狀態分別為 HIGH 與 LOW 時，會造成短路"
+          },
+          "answer": "C"
+        },
+        {
+          "id": "applications-32",
+          "number": 32,
+          "text": "請問 Arduino Uno 上的 AVR 微控制器，在進行 UART 傳送接收時，其傳送或接收暫存器一次可以存放幾個位元組的資料？",
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "4",
+            "D": "8"
+          },
+          "answer": "A"
+        },
+        {
+          "id": "applications-33",
+          "number": 33,
+          "text": "使用 I²C 介面通訊時，用來選取 Slave 裝置的位址長度為多少個位元？",
+          "options": {
+            "A": "5",
+            "B": "6",
+            "C": "7",
+            "D": "8"
+          },
+          "answer": "C"
+        },
+        {
+          "id": "applications-34",
+          "number": 34,
+          "text": "下列何者為 Raspberry Pi 3 宣稱已可配備新的作業系統？",
+          "options": {
+            "A": "Android Pi",
+            "B": "Foxberry Pi",
+            "C": "Ubuntu Mate",
+            "D": "Windows 10 IoT Core"
+          },
+          "answer": "D"
+        },
+        {
+          "id": "applications-35",
+          "number": 35,
+          "text": "下列何者版本的 USB 接頭，在連接設備時沒有方向性的問題？",
+          "options": {
+            "A": "USB 3.1 Type A",
+            "B": "USB 3.1 Type B",
+            "C": "USB 3.1 Type C",
+            "D": "以上皆是"
+          },
+          "answer": "C"
+        },
+        {
+          "id": "applications-36",
+          "number": 36,
+          "text": "下列何種 IaaS（Infrastructure as a Service）建構技術，不適合做為物聯網平台的應用程式執行環境？",
+          "options": {
+            "A": "Hypervisor & Virtual Machine",
+            "B": "Container Technology",
+            "C": "Database Store Procedure",
+            "D": "Physical Server Cluster"
+          },
+          "answer": "C"
+        },
+        {
+          "id": "applications-37",
+          "number": 37,
+          "text": "下列何種是物聯網雲平台，資料收集常見的操作方式？",
+          "options": {
+            "A": "雲端伺服器負責主動向物聯網裝置建立連線，並定期蒐集監測數據",
+            "B": "雲端伺服器被動接收由物聯網閘道器或物聯網裝置主動上傳的監測數據",
+            "C": "物聯網裝置透過特殊指令直接將數據傳送至物聯網雲平台內的 NoSQL Data Store 進行儲存",
+            "D": "物聯網裝置保留監測數據，當使用者有需要時才藉由雲端伺服器，主動向物聯網裝置獲取歷史資料呈現"
+          },
+          "answer": "B"
+        },
+        {
+          "id": "applications-38",
+          "number": 38,
+          "text": "以下何者並非物聯網雲平台常用的資料蒐集數據緩存技術？",
+          "options": {
+            "A": "Memory Cache Service",
+            "B": "Distributed Message Service",
+            "C": "File Based Persistent Queue",
+            "D": "Tape Data Store"
+          },
+          "answer": "D"
+        },
+        {
+          "id": "applications-39",
+          "number": 39,
+          "text": "關於雲端服務的特性，下列敘述何者不正確？",
+          "options": {
+            "A": "在雲端執行的功能，使用者無需得知提供者的位置",
+            "B": "通常不需連上網路即可使用",
+            "C": "需要即時的部署，且可動態來進行調整擴充所需的資源",
+            "D": "可根據服務使用單位或是使用數量來進行計價"
+          },
+          "answer": "B"
+        },
+        {
+          "id": "applications-40",
+          "number": 40,
+          "text": "架設雲端系統時為何要注意到負載平衡？",
+          "options": {
+            "A": "為了提供大量的使用者存取雲服務",
+            "B": "使用量高時達成平衡負載",
+            "C": "使用量低時降低資源使用",
+            "D": "以上皆是"
+          },
+          "answer": "D"
+        },
+        {
+          "id": "applications-41",
+          "number": 41,
+          "text": "物聯網雲端服務有時會用到開放資料（Open Data）。關於 Open Data，下列敘述何者不正確？",
+          "options": {
+            "A": "應用主要是在非文字的資料素材",
+            "B": "可能需要付費才能取得",
+            "C": "監管單位一定是公家機關",
+            "D": "可以開放給社會公眾的"
+          },
+          "answer": "C"
+        },
+        {
+          "id": "applications-42",
+          "number": 42,
+          "text": "關於大數據分析，下列敘述何者正確？",
+          "options": {
+            "A": "可以 100% 精準的預測未來",
+            "B": "可以依據收集到的資料，推估出趨勢走向",
+            "C": "收集到的大數據資料都很準確",
+            "D": "大數據資料的資料種類不多，很好處理"
+          },
+          "answer": "B"
+        },
+        {
+          "id": "applications-43",
+          "number": 43,
+          "text": "GPL（General Public License）類別的開放源碼軟體（Open Source Software, OSS）授權，包括 GPL-2.0、LGPL-2.1、GPL-3.0、LGPL-3.0、與 AGPL-3.0，其授權特性主要為下列何者？",
+          "options": {
+            "A": "不能取得程式原始碼",
+            "B": "程式的改作者與散佈者不需要保障後手的改作與散佈自由",
+            "C": "承襲嚴格 Strong Copyleft 精神，軟體專案無論後續如何散佈，使用者都會擁有不受限制的改作與重製散佈之自由",
+            "D": "原始專案著作權利人的著作名譽，使用者對於此類授權元件，具有不受任何拘束的改作與重製、散佈自由，甚至改作之後的程式原始碼，也不限定一定得依自由開源授權的方式接續散佈，但一旦散佈的話，必須要保留、彰顯原專案權利人的著作聲明與免責聲明，以及其他個別條款進一步要求的顯名聲明"
+          },
+          "answer": "C"
+        },
+        {
+          "id": "applications-44",
+          "number": 44,
+          "text": "下列哪一類軟體，使用者可在試用期間內對它免費使用及複製，但有使用期限或功能限制？",
+          "options": {
+            "A": "公共領域軟體（Public-domain Software）",
+            "B": "共享軟體（Shareware）",
+            "C": "免費軟體（Freeware）",
+            "D": "自由軟體（Free Software）與 USSD（非結構化補充資料）"
+          },
+          "answer": "B"
+        },
+        {
+          "id": "applications-45",
+          "number": 45,
+          "text": "關於開源授權，下列敘述何者正確？",
+          "options": {
+            "A": "BSD License 是由加州柏克萊大學所發展",
+            "B": "MIT License 是由麻省理工學院所發展",
+            "C": "GPL 與 LGPL 皆起源於 GNU",
+            "D": "以上皆是"
+          },
+          "answer": "D"
+        },
+        {
+          "id": "applications-46",
+          "number": 46,
+          "text": "關於物聯網的開放源碼專案，下列敘述何者正確？",
+          "options": {
+            "A": "AllJoyn 由 AllSeen 聯盟所推動",
+            "B": "IoTivity 是由開放互連聯盟（The Open Interconnect Consortium, OIC）所推出",
+            "C": "OpenThread 是由 Nest Labs 所推出",
+            "D": "以上皆是"
+          },
+          "answer": "D"
+        },
+        {
+          "id": "applications-47",
+          "number": 47,
+          "text": "關於開源軟體，下列敘述何者不正確？",
+          "options": {
+            "A": "開源軟體即開放原始碼軟體",
+            "B": "就算不是開源軟體的原始開發人員，其他程式開發員也可以修改該軟體",
+            "C": "開源軟體一定是免費軟體",
+            "D": "程式開發員可以藉由觀摩開源軟體，學習開發特定軟體的技術"
+          },
+          "answer": "C"
+        },
+        {
+          "id": "applications-48",
+          "number": 48,
+          "text": "選用開源軟體有何缺點？",
+          "options": {
+            "A": "無法修改",
+            "B": "無法與其他系統整合",
+            "C": "系統出問題時，通常得自己想辦法解決",
+            "D": "開源軟體效能一定比封閉系統差"
+          },
+          "answer": "C"
+        },
+        {
+          "id": "applications-49",
+          "number": 49,
+          "text": "如何辨識軟體的授權資訊？",
+          "options": {
+            "A": "若該軟體專案有建置網站，則必定不是開源軟體",
+            "B": "只能從軟體專案的網站內資訊宣告，才能知道其授權方式",
+            "C": "在軟體原始碼的資料夾內，找看看是否有 README 或 NOTICE 的純文字檔案",
+            "D": "檢視開源軟體個別原始碼檔案，通常授權資訊會寫在檔案結尾之處"
+          },
+          "answer": "C"
+        },
+        {
+          "id": "applications-50",
+          "number": 50,
+          "text": "開源軟體針對原始程式，其授權條款範圍通常包含下列哪項議題？",
+          "options": {
+            "A": "要求他人再散佈程式時，是否也得提供原始碼",
+            "B": "是否允許他人對原始程式進行再授權",
+            "C": "是否願意將程式所包含的專利授權出來",
+            "D": "以上皆是"
+          },
+          "answer": "D"
+        }
+      ]
+    }
+  ]
+}
